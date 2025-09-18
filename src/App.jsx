@@ -1,7 +1,7 @@
 import { BrowserRouter, Route, Routes } from "react-router-dom";
 import Profile from "./Profile";
-import Login from "./Login";
 import Body from "./Body";
+import Login from "./Login";
 
 function App() {
   return (
@@ -14,7 +14,6 @@ function App() {
       </Route>
       </Routes>
     </BrowserRouter>
-      {/* <Navbar/> */}
     </>
   );
 }
